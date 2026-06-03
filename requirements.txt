@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+streamlit
+streamlit-drawable-canvas
+python-multipart
+pydantic-settings
+numpy
+pandas
+pillow
+joblib
+scikit-learn
+plotly
+requests
