@@ -21,11 +21,9 @@ class ModelBundle:
 def build_pipeline() -> Pipeline:
     return Pipeline(
         steps=[
-            ("scaler", StandardScaler()),
-            ("classifier", LogisticRegression(max_iter=1000, solver="lbfgs", C=0.1)),
+            ("classifier", LogisticRegression(max_iter=500, solver="saga", C=0.5, n_jobs=1)),
         ]
     )
-
 
 def train_baseline_model(random_state: int = 42) -> ModelBundle:
     mnist = fetch_openml("mnist_784", version=1, as_frame=False, parser="auto")
